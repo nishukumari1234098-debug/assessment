@@ -1,0 +1,31 @@
+body{
+  background-color: black;
+  color: white;
+}
+
+.userCard{
+  border: 2px solid gray;
+  margin: 30px;
+  padding: 20px;
+}
+
+.userCard p{
+  font-size: 25px;
+}
+
+.heading{
+  text-align: center;
+  font-size: 50px;
+  color: rgb(168, 168, 16);
+}
+
+.counter{
+  padding: 20px;
+  margin: 30px;
+  border: 2px solid gray;
+}
+
+.counter h1{
+  font-size: 40px;
+  text-align: center;
+}
